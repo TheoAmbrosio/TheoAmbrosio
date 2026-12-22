@@ -7,8 +7,8 @@ Usually doing something that I think is fun.
 
 I'm a Jr. Forward Deployed Engineer in the summer program at [1565](https://1565.io), a startup accelerator in Rio. I work on two projects there, both with private code:
 
-- 🚌 **Bizu**: a WhatsApp bot that shows where Rio's buses are and how long until yours arrives, using the city's real-time data. It's one of the startups accelerated by 1565, and I'm helping with the technical side, including arrival-time prediction and routes. Follow it at [@bizu.rio](https://www.instagram.com/bizu.rio).
-- 🪙 **[eFix](https://efix.finance)**: a fintech that brings Brazilian fixed income to the blockchain, with a token backed by funds that follow the CDI, Brazil's benchmark rate. I'm helping on the technical side and going deeper into blockchain and security.
+- **Bizu**: a WhatsApp bot that shows where Rio's buses are and how long until yours arrives, using the city's real-time data. It's one of the startups accelerated by 1565, and I'm helping with the technical side, including arrival-time prediction and routes. Follow it at [@bizu.rio](https://www.instagram.com/bizu.rio).
+- **[eFix](https://efix.finance)**: a fintech that brings Brazilian fixed income to the blockchain, with a token backed by funds that follow the CDI, Brazil's benchmark rate. I'm helping on the technical side and going deeper into blockchain and security.
 
 I'm also a PICME (CNPq) scholar, studying image classification with deep learning in PyTorch as a first step towards medical images.
 
